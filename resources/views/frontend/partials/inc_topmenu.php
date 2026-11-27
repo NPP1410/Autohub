@@ -47,6 +47,14 @@
                 <a href="order-product.php" class="submenu-link">Order Product</a>
             </div>
 
+            <a href="<?= htmlspecialchars(route('frontend.favorites.index'), ENT_QUOTES, 'UTF-8') ?>" class="menu-link<?= ($pageName ?? '') === 'favorites' ? ' active' : '' ?>" data-page="favorites"<?= ($pageName ?? '') === 'favorites' ? ' aria-current="page"' : '' ?>>
+                <i class="bi bi-heart" aria-hidden="true"></i><span>รายการโปรด</span>
+            </a>
+
+            <a href="<?= htmlspecialchars(route('frontend.cart.index'), ENT_QUOTES, 'UTF-8') ?>" class="menu-link<?= ($pageName ?? '') === 'cart' ? ' active' : '' ?>" data-page="cart"<?= ($pageName ?? '') === 'cart' ? ' aria-current="page"' : '' ?>>
+                <i class="bi bi-cart3" aria-hidden="true"></i><span>ตะกร้าสินค้า</span>
+            </a>
+
             <a href="new-model.php" class="menu-link<?= ($pageName ?? '') === 'new-model' ? ' active' : '' ?>" data-page="new-model"<?= ($pageName ?? '') === 'new-model' ? ' aria-current="page"' : '' ?>>
                 <i class="bi bi-patch-plus"></i>
                 <span>New Model</span>

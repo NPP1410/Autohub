@@ -25,11 +25,11 @@ document.addEventListener('DOMContentLoaded', function () {
         notice.textContent = feedback.text;
         document.querySelector('main')?.prepend(notice);
     }
-    document.querySelectorAll('form[action$="logout.php"]').forEach(form => {
+    document.querySelectorAll('form[action$="logout.php"], form[action*="business-documents/"][action$="/delete"]').forEach(form => {
         form.addEventListener('submit', async function (event) {
             if (!window.Swal) return;
             event.preventDefault();
-            const result = await Swal.fire({icon: 'question', titleText: 'ต้องการออกจากระบบหรือไม่?', showCancelButton: true, confirmButtonText: 'ออกจากระบบ', cancelButtonText: 'ยกเลิก', confirmButtonColor: '#ff4b32'});
+            const result = await Swal.fire({icon: 'question', titleText: form.action.endsWith('/delete') ? 'ต้องการลบไฟล์นี้หรือไม่?' : 'ต้องการออกจากระบบหรือไม่?', showCancelButton: true, confirmButtonText: form.action.endsWith('/delete') ? 'ลบไฟล์' : 'ออกจากระบบ', cancelButtonText: 'ยกเลิก', confirmButtonColor: '#ff4b32'});
             if (result.isConfirmed) HTMLFormElement.prototype.submit.call(form);
         });
     });

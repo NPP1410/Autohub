@@ -14,6 +14,7 @@
             <div class="container-fluid">
                 @include("$prefix.layout.breadcrumb")
 
+                <div class="d-flex gap-2 mb-3"><a class="btn btn-outline-primary" href="{{ route('webpanel.frontend-members') }}">สมาชิกหน้าบ้าน B2C / B2B</a>@if(\App\Helpers\Helper::canViewAllCustomers())<a class="btn btn-outline-primary" href="{{ route('webpanel.product-prices') }}">ราคาสินค้า B2C / B2B</a>@endif</div>
                 <div class="row g-3 mb-4">
                     <div class="col-xl-3 col-sm-6"><div class="card customer-stat primary mb-0"><div class="card-body"><div><div class="customer-stat-label">ลูกค้าทั้งหมด</div><h3 class="customer-stat-value">{{ number_format($stats['total']) }}</h3></div><span class="customer-stat-icon"><i class="bx bx-group"></i></span></div></div></div>
                     <div class="col-xl-3 col-sm-6"><div class="card customer-stat success mb-0"><div class="card-body"><div><div class="customer-stat-label">พร้อมใช้ออกเอกสาร</div><h3 class="customer-stat-value text-success">{{ number_format($stats['ready']) }}</h3></div><span class="customer-stat-icon"><i class="bx bx-shield-quarter"></i></span></div></div></div>

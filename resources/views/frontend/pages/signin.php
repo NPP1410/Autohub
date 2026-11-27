@@ -90,16 +90,16 @@ $pageName = "login";
 
                                         <label for="loginEmail"
                                                class="login-box__label">
-                                            Email<span>*</span>
+                                            Email / Username<span>*</span>
                                         </label>
 
                                         <input
-                                            type="email"
+                                            type="text"
                                             id="loginEmail"
-                                            name="email" value="<?= htmlspecialchars(old('email', ''), ENT_QUOTES, 'UTF-8') ?>" maxlength="254"
+                                            name="login" value="<?= htmlspecialchars(old('login', old('email', '')), ENT_QUOTES, 'UTF-8') ?>" maxlength="254"
                                             class="form-control login-box__input"
-                                            placeholder="mail@example.com"
-                                            autocomplete="email"
+                                            placeholder="อีเมล B2C หรือ Username B2B"
+                                            autocomplete="username"
                                             required>
 
                                     </div>

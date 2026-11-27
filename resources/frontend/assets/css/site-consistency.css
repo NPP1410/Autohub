@@ -83,3 +83,11 @@ body:not(.login-page) .main-content > .page-content {
     padding: 20px 16px 32px;
   }
 }
+
+/* Shipping address headings, labels and entered values. */
+.shipping-address legend,
+.shipping-address .form-label,
+.shipping-address .form-control,
+.shipping-address .form-select {
+  color: #000;
+}

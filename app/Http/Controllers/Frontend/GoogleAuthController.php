@@ -59,10 +59,10 @@ class GoogleAuthController extends Controller
         }
         $linked = FrontendUser::where('google_subject', $identity['subject'])->first();
         if ($linked) {
-            if (!$linked->is_active || $linked->email !== $identity['email']) return $this->accountFailure();
+            if ($linked->isBusiness() || !$linked->is_active || $linked->email !== $identity['email']) return $this->accountFailure();
             return $this->signIn($request, $linked);
         }
-        $user = FrontendUser::where('email', $identity['email'])->where('is_active', true)->first();
+        $user = FrontendUser::where('email', $identity['email'])->where('is_active', true)->where('account_type', 'b2c')->first();
         if (!$user || $user->google_subject !== null) return $this->accountFailure();
         // Matching email alone never links an account. Existing password is required once.
         $request->session()->put('frontend.google.pending', array_merge($identity, ['user_id' => $user->id, 'expires' => now()->addMinutes(5)->timestamp]));
@@ -97,7 +97,7 @@ class GoogleAuthController extends Controller
         try {
             $user = DB::transaction(function () use ($pending, $data) {
                 $user = FrontendUser::whereKey($pending['user_id'])->lockForUpdate()->first();
-                if (!$user || !$user->is_active || $user->email !== $pending['email'] ||
+                if (!$user || $user->isBusiness() || !$user->is_active || $user->email !== $pending['email'] ||
                     ($user->google_subject !== null && $user->google_subject !== $pending['subject']) ||
                     !Hash::check($data['password'], $user->getAuthPassword())) return null;
                 $user->forceFill(['google_subject' => $pending['subject']])->save();

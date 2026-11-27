@@ -109,6 +109,17 @@ Route::group(['middleware' => ['Webpanel']], function () {
 
 
         Route::prefix('customer')->group(function () {
+            Route::get('/frontend-members',[Webpanel\FrontendMemberController::class,'index'])->name('webpanel.frontend-members');
+            Route::get('/frontend-members/add',[Webpanel\FrontendMemberController::class,'form'])->name('webpanel.frontend-members.add');
+            Route::post('/frontend-members/add',[Webpanel\FrontendMemberController::class,'save'])->name('webpanel.frontend-members.store');
+            Route::get('/frontend-members/{id}/edit',[Webpanel\FrontendMemberController::class,'form'])->whereNumber('id')->name('webpanel.frontend-members.edit');
+            Route::post('/frontend-members/{id}/edit',[Webpanel\FrontendMemberController::class,'save'])->whereNumber('id')->name('webpanel.frontend-members.update');
+            Route::get('/frontend-documents/{id}',[Webpanel\FrontendMemberController::class,'document'])->whereNumber('id')->name('webpanel.frontend-documents');
+            Route::get('/product-prices',[Webpanel\WholesalePriceController::class,'index'])->name('webpanel.product-prices');
+            Route::post('/product-prices/{id}/retail',[Webpanel\WholesalePriceController::class,'saveRetail'])->whereNumber('id')->name('webpanel.product-prices.retail');
+            Route::post('/product-prices/{id}/wholesale',[Webpanel\WholesalePriceController::class,'save'])->whereNumber('id')->name('webpanel.product-prices.wholesale');
+            Route::get('/wholesale-prices',[Webpanel\WholesalePriceController::class,'index'])->name('webpanel.wholesale-prices');
+            Route::post('/wholesale-prices/{id}',[Webpanel\WholesalePriceController::class,'save'])->whereNumber('id')->name('webpanel.wholesale-prices.save');
             Route::get('/', [Webpanel\CustomerController::class, 'index']);
             Route::get('/add', [Webpanel\CustomerController::class, 'add']);
             Route::post('/add', [Webpanel\CustomerController::class, 'insert']);

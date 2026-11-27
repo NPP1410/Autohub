@@ -54,3 +54,9 @@ pnpm-debug.log*
 # Local tool files
 .phpactor.yml
 .phpunit.result.cache
+
+# Private B2B identity/company documents
+/storage/app/frontend-private/
+
+# Private catalog import backup/report
+/storage/app/private/catalog-imports/

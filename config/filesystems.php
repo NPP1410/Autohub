@@ -42,6 +42,7 @@ return [
     */
 
     'disks' => [
+        'frontend_private' => ['driver' => 'local', 'root' => storage_path('app/frontend-private'), 'visibility' => 'private', 'throw' => true],
 
         'local' => [
             'driver' => 'local',

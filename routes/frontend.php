@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Frontend\AuthController;
+use App\Http\Controllers\Frontend\RegistrationController;
 use App\Http\Controllers\Frontend\GoogleAuthController;
 use App\Http\Controllers\Frontend\PageController;
 use App\Http\Controllers\Frontend\ProfileController;
@@ -9,6 +10,7 @@ use App\Http\Middleware\FrontendAuthenticate;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('frontend')->name('frontend.')->group(function () {
+    Route::get('/address-options', \App\Http\Controllers\Frontend\ThaiAddressController::class)->name('address-options');
     Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])->name('google.redirect');
     Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])->name('google.callback');
     Route::get('/auth/google/link', [GoogleAuthController::class, 'showLink'])->name('google.link');
@@ -25,11 +27,18 @@ Route::prefix('frontend')->name('frontend.')->group(function () {
     Route::post('/forgot-password.php', [AuthController::class, 'sendResetLink'])->name('password.email');
     Route::get('/reset-password/{token}', [AuthController::class, 'showResetPassword'])->name('password.reset');
     Route::post('/reset-password.php', [AuthController::class, 'resetPassword'])->name('password.update');
-    Route::get('/register.php', function () {
-        return redirect()->route('frontend.signin')->with('frontend.status', 'กรุณาติดต่อผู้ดูแลเพื่อเปิดบัญชีคู่ค้า');
-    })->name('registration-info');
+    Route::get('/register.php', [RegistrationController::class, 'show'])->name('registration-info');
+    Route::post('/register.php', [RegistrationController::class, 'store'])->name('register');
 
     Route::middleware(FrontendAuthenticate::class)->group(function () {
+        Route::get('/business-documents/{id}', [ProfileController::class, 'document'])->whereNumber('id')->name('documents.download');
+        Route::post('/business-documents/{id}/delete', [ProfileController::class, 'deleteDocument'])->whereNumber('id')->name('documents.delete');
+        Route::get('/cart.php', [\App\Http\Controllers\Frontend\CartController::class, 'index'])->name('cart.index');
+        Route::post('/cart/add', [\App\Http\Controllers\Frontend\CartController::class, 'add'])->middleware('throttle:120,1')->name('cart.add');
+        Route::post('/cart/update', [\App\Http\Controllers\Frontend\CartController::class, 'update'])->middleware('throttle:120,1')->name('cart.update');
+        Route::post('/cart/remove', [\App\Http\Controllers\Frontend\CartController::class, 'remove'])->middleware('throttle:120,1')->name('cart.remove');
+        Route::get('/favorites.php', [ProductController::class, 'favorites'])->name('favorites.index');
+        Route::post('/favorites', [\App\Http\Controllers\Frontend\FavoriteController::class, 'update'])->middleware('throttle:120,1')->name('favorites.update');
         Route::get('/product.php', [ProductController::class, 'index'])->name('catalog.index');
         Route::get('/product-detail.php', [ProductController::class, 'show'])->name('catalog.show');
         Route::get('/search.php', [ProductController::class, 'index'])->name('catalog.search');

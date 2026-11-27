@@ -77,9 +77,11 @@ $userImage = asset('frontend-assets/images/avatar.svg');
         </div>
 
         <!-- Cart (ถ้าไม่ใช้สามารถลบส่วนนี้ได้) -->
-        <a href="cart.php" class="topbar-icon-btn cart-btn"
-            aria-label="Shopping cart">
+        <a href="<?= htmlspecialchars(route('frontend.cart.index'), ENT_QUOTES, 'UTF-8') ?>" class="topbar-icon-btn cart-btn"
+            aria-label="ตะกร้าสินค้า" style="position:relative">
             <i class="bi bi-cart3"></i>
+            <?php $frontendCartCount=app(\App\Services\Frontend\Cart::class)->count(); ?>
+            <span class="badge rounded-pill bg-danger" data-cart-count aria-label="จำนวนสินค้าในตะกร้า"<?= $frontendCartCount===0?' hidden':'' ?> style="position:absolute;top:-4px;right:-8px;font-size:10px"><?= $frontendCartCount ?></span>
         </a>
 
         <!-- Profile Dropdown -->
@@ -128,3 +130,7 @@ $userImage = asset('frontend-assets/images/avatar.svg');
 
     </div>
 </header>
+
+<?php if (auth('frontend')->user()?->isBusiness() && !in_array($pageName ?? '', ['product','product-detail','search','edit-profile'], true)): ?>
+<div class="alert alert-info mx-3 mt-3" role="note">บัญชีขายส่ง B2B: ราคาบนหน้าตัวอย่างยังไม่ใช่ราคาขายส่งของคุณ กรุณาตรวจสอบที่ <a href="<?= htmlspecialchars(route('frontend.catalog.index'), ENT_QUOTES, 'UTF-8') ?>">รายการสินค้าและราคาขายส่ง</a></div>
+<?php endif; ?>

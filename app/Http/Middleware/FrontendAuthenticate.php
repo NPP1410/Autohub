@@ -13,7 +13,7 @@ class FrontendAuthenticate
         $guard = Auth::guard('frontend');
         $user = $guard->user();
 
-        if (!$user || !$user->is_active) {
+        if (!$user || !$user->is_active || ($user->isBusiness() && !\App\Models\Backend\CustomerModel::where('id', $user->customer_id)->where('isActive', 'Y')->exists())) {
             if ($user) {
                 $guard->logout();
             }

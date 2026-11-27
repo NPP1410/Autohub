@@ -1,0 +1,6927 @@
+{
+  "version": 1,
+  "received_at": "2026-11-26",
+  "sources": [
+    {
+      "file": "รหัสสินค้า+รายละเอียด.xlsx",
+      "sha256": "d612b8dc5a6938968dddef885a7e96af469ead3c054bd90d13846609ccb4e210",
+      "sheets": [
+        "Sheet1"
+      ]
+    },
+    {
+      "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+      "sha256": "d7c770659301f76c84289f14f64e7b619aa6425cf60aa1b453448bb88b639bb4",
+      "sheets": [
+        "Sheet1",
+        "รหัสสินค้า EV"
+      ]
+    }
+  ],
+  "counts": {
+    "tire": 257,
+    "charger": 19
+  },
+  "duplicate_rows_skipped": 257,
+  "issues": [
+    {
+      "sku": "ZC-PCR00116",
+      "reason": "SKU spelling preserved. Confirm whether distinct from ZC-PCR0116; not merged or renumbered."
+    }
+  ],
+  "products": [
+    {
+      "sku": "ZC-PCR0001",
+      "kind": "tire",
+      "name": "ARISUN 175/70R13 82T (ZP01)",
+      "description": "ARISUN 175/70R13 82T (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "175/70R13",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "T",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 2
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 2
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0002",
+      "kind": "tire",
+      "name": "ARISUN 175/65R14 82H (ZP01)",
+      "description": "ARISUN 175/65R14 82H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "175/65R14",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 3
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 3
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0003",
+      "kind": "tire",
+      "name": "ARISUN 185/65R14 86H (ZP01)",
+      "description": "ARISUN 185/65R14 86H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "185/65R14",
+      "specifications": {
+        "load_index": "86",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 4
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 4
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0004",
+      "kind": "tire",
+      "name": "ARISUN 195/60R14 86H (ZP01)",
+      "description": "ARISUN 195/60R14 86H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "195/60R14",
+      "specifications": {
+        "load_index": "86",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 5
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 5
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0005",
+      "kind": "tire",
+      "name": "ARISUN 185/60R15 84H (ZP01)",
+      "description": "ARISUN 185/60R15 84H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "185/60R15",
+      "specifications": {
+        "load_index": "84",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 6
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 6
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0006",
+      "kind": "tire",
+      "name": "ARISUN 185/65R15 88H (ZP01)",
+      "description": "ARISUN 185/65R15 88H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "185/65R15",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 7
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 7
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0007",
+      "kind": "tire",
+      "name": "ARISUN 195/50R15 82V (ZP01)",
+      "description": "ARISUN 195/50R15 82V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "195/50R15",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 8
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 8
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0008",
+      "kind": "tire",
+      "name": "ARISUN 195/55R15 85V (ZP01)",
+      "description": "ARISUN 195/55R15 85V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "195/55R15",
+      "specifications": {
+        "load_index": "85",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 9
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 9
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0009",
+      "kind": "tire",
+      "name": "ARISUN 195/60R15 88H (ZP01)",
+      "description": "ARISUN 195/60R15 88H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "195/60R15",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 10
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 10
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0010",
+      "kind": "tire",
+      "name": "ARISUN 195/65R15 91H (ZP01)",
+      "description": "ARISUN 195/65R15 91H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "195/65R15",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 11
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 11
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0011",
+      "kind": "tire",
+      "name": "ARISUN 205/70R15 96H (ZP01)",
+      "description": "ARISUN 205/70R15 96H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "205/70R15",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 12
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 12
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR00116",
+      "kind": "tire",
+      "name": "ARISUN 215/55R17 98W XL (ZS03)",
+      "description": "ARISUN 215/55R17 98W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "215/55R17",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 13
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 13
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0012",
+      "kind": "tire",
+      "name": "ARISUN 215/70R15 98H (ZP01)",
+      "description": "ARISUN 215/70R15 98H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "215/70R15",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 14
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 14
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0013",
+      "kind": "tire",
+      "name": "ARISUN 185/55R16 83V (ZP01)",
+      "description": "ARISUN 185/55R16 83V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "185/55R16",
+      "specifications": {
+        "load_index": "83",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 15
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 15
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0014",
+      "kind": "tire",
+      "name": "ARISUN 205/50R16 87V (ZP01)",
+      "description": "ARISUN 205/50R16 87V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "205/50R16",
+      "specifications": {
+        "load_index": "87",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 16
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 16
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0015",
+      "kind": "tire",
+      "name": "ARISUN 205/55R16 91V (ZP01)",
+      "description": "ARISUN 205/55R16 91V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "205/55R16",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 17
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 17
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0016",
+      "kind": "tire",
+      "name": "ARISUN 215/65R16 98H (ZP01)",
+      "description": "ARISUN 215/65R16 98H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "215/65R16",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 18
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 18
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0017",
+      "kind": "tire",
+      "name": "ARISUN 215/55R17 94V (ZP01)",
+      "description": "ARISUN 215/55R17 94V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "215/55R17",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 19
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 19
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0018",
+      "kind": "tire",
+      "name": "ARISUN 225/50R17 94V (ZP01)",
+      "description": "ARISUN 225/50R17 94V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/50R17",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 20
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 20
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0019",
+      "kind": "tire",
+      "name": "ARISUN 225/55R17 97H (ZP01)",
+      "description": "ARISUN 225/55R17 97H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R17",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 21
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 21
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0021",
+      "kind": "tire",
+      "name": "ARISUN LT305/55R20-10PR 121/118Q (ZG06)",
+      "description": "ARISUN LT305/55R20-10PR 121/118Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT305/55R20",
+      "specifications": {
+        "load_index": "121/118",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 22
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 22
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0022",
+      "kind": "tire",
+      "name": "ARISUN 225/65R17 102T (ZP01)",
+      "description": "ARISUN 225/65R17 102T (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/65R17",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "T",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 23
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 23
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0023",
+      "kind": "tire",
+      "name": "ARISUN 235/65R17 104H (ZP01)",
+      "description": "ARISUN 235/65R17 104H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R17",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 24
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 24
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0024",
+      "kind": "tire",
+      "name": "ARISUN 235/50R18 97V (ZP01)",
+      "description": "ARISUN 235/50R18 97V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "235/50R18",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 25
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 25
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0025",
+      "kind": "tire",
+      "name": "ARISUN 245/45R18 100V XL (ZP01)",
+      "description": "ARISUN 245/45R18 100V XL (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "245/45R18",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 26
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 26
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0026",
+      "kind": "tire",
+      "name": "ARISUN 235/65R18 106T (ZP01)",
+      "description": "ARISUN 235/65R18 106T (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R18",
+      "specifications": {
+        "load_index": "106",
+        "speed_rating": "T",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 27
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 27
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0027",
+      "kind": "tire",
+      "name": "ARISUN 225/65R17 102H (ZG02)",
+      "description": "ARISUN 225/65R17 102H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/65R17",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 28
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 28
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0028",
+      "kind": "tire",
+      "name": "ARISUN 225/75R15 102T (ZG02)",
+      "description": "ARISUN 225/75R15 102T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/75R15",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 29
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 29
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0029",
+      "kind": "tire",
+      "name": "ARISUN 235/55R18 100V (ZG02)",
+      "description": "ARISUN 235/55R18 100V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/55R18",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 30
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 30
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0031",
+      "kind": "tire",
+      "name": "ARISUN 245/70R16 107T (ZG02)",
+      "description": "ARISUN 245/70R16 107T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "245/70R16",
+      "specifications": {
+        "load_index": "107",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 31
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 31
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0032",
+      "kind": "tire",
+      "name": "ARISUN 255/55R18 109V (ZG02)",
+      "description": "ARISUN 255/55R18 109V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "255/55R18",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 32
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 32
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0033",
+      "kind": "tire",
+      "name": "ARISUN 265/65R17 112H (ZG02)",
+      "description": "ARISUN 265/65R17 112H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "265/65R17",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 33
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 33
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0034",
+      "kind": "tire",
+      "name": "ARISUN 215/70R16 100T (ZG02)",
+      "description": "ARISUN 215/70R16 100T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "215/70R16",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 34
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 34
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0035",
+      "kind": "tire",
+      "name": "ARISUN 225/70R15 100T (ZG02)",
+      "description": "ARISUN 225/70R15 100T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/70R15",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 35
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 35
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0036",
+      "kind": "tire",
+      "name": "ARISUN 225/60R18 100H (ZG02)",
+      "description": "ARISUN 225/60R18 100H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/60R18",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 36
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 36
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0037",
+      "kind": "tire",
+      "name": "ARISUN 265/50R20 111V XL (ZG02)",
+      "description": "ARISUN 265/50R20 111V XL (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "265/50R20",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 37
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 37
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0038",
+      "kind": "tire",
+      "name": "ARISUN 235/55R17 99H (ZP01)",
+      "description": "ARISUN 235/55R17 99H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "235/55R17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 38
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 38
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0039",
+      "kind": "tire",
+      "name": "ARISUN 265/60R18 114V XL (ZG02)",
+      "description": "ARISUN 265/60R18 114V XL (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "265/60R18",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 39
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 39
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0041",
+      "kind": "tire",
+      "name": "ARISUN 275/55R20 117V XL (ZG02)",
+      "description": "ARISUN 275/55R20 117V XL (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "275/55R20",
+      "specifications": {
+        "load_index": "117",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 40
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 40
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0042",
+      "kind": "tire",
+      "name": "ARISUN 225/75R15C-12PR (121/117M) (ZX15)",
+      "description": "ARISUN 225/75R15C-12PR (121/117M) (ZX15)",
+      "brand": "ARISUN",
+      "tire_size": "225/75R15C",
+      "specifications": {
+        "load_index": "121/117",
+        "speed_rating": "M",
+        "tread_pattern": "ZX15",
+        "ply_rating": "12PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 41
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 41
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0044",
+      "kind": "tire",
+      "name": "ARISUN 265/70R16 112T (ZG02)",
+      "description": "ARISUN 265/70R16 112T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "265/70R16",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 42
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 42
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0046",
+      "kind": "tire",
+      "name": "ARISUN 225/55R19 99V (ZG02)",
+      "description": "ARISUN 225/55R19 99V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R19",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 43
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 43
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0047",
+      "kind": "tire",
+      "name": "ARISUN 215/45ZR17 91W (ZS03)",
+      "description": "ARISUN 215/45ZR17 91W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "215/45ZR17",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 44
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 44
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0049",
+      "kind": "tire",
+      "name": "ARISUN LT245/75R16-10PR 120/116S (ZG06)",
+      "description": "ARISUN LT245/75R16-10PR 120/116S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT245/75R16",
+      "specifications": {
+        "load_index": "120/116",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 45
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 45
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0050",
+      "kind": "tire",
+      "name": "ARISUN  235/65R17 104H( ZG02)",
+      "description": "ARISUN  235/65R17 104H( ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R17",
+      "specifications": {
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 46
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 46
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0051",
+      "kind": "tire",
+      "name": "ARISUN 225/55R19 99V (ZS03)",
+      "description": "ARISUN 225/55R19 99V (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R19",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "V",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 47
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 47
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0052",
+      "kind": "tire",
+      "name": "ARISUN 265/70R16 112S (ZG06)",
+      "description": "ARISUN 265/70R16 112S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/70R16",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 48
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 48
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0053",
+      "kind": "tire",
+      "name": "ARISUN 265/50R20 111T XL (ZG06)",
+      "description": "ARISUN 265/50R20 111T XL (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/50R20",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 49
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 49
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0055",
+      "kind": "tire",
+      "name": "ARISUN 275/55R20 113S (ZG06)",
+      "description": "ARISUN 275/55R20 113S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "275/55R20",
+      "specifications": {
+        "load_index": "113",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 50
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 50
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0056",
+      "kind": "tire",
+      "name": "ARISUN 225/55R17 97W (ZS03)",
+      "description": "ARISUN 225/55R17 97W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R17",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 51
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 51
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0057",
+      "kind": "tire",
+      "name": "ARISUN 235/70R15 102T (ZG02)",
+      "description": "ARISUN 235/70R15 102T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/70R15",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 52
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 52
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0058",
+      "kind": "tire",
+      "name": "ARISUN 215/60R17 96H (ZG02)",
+      "description": "ARISUN 215/60R17 96H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "215/60R17",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 53
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 53
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0059",
+      "kind": "tire",
+      "name": "ARISUN 31×10.50R15LT-6PR 109S (ZG06)",
+      "description": "ARISUN 31×10.50R15LT-6PR 109S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "31×10.50R15LT",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 54
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 54
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0060",
+      "kind": "tire",
+      "name": "ARISUN 235/40ZR18 95W XL (ZS03)",
+      "description": "ARISUN 235/40ZR18 95W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/40ZR18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 55
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 55
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0061",
+      "kind": "tire",
+      "name": "ARISUN 235/50R19 99V (ZG02)",
+      "description": "ARISUN 235/50R19 99V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/50R19",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 56
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 56
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0062",
+      "kind": "tire",
+      "name": "ARISUN 215/50ZR17 95W (ZS03)",
+      "description": "ARISUN 215/50ZR17 95W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "215/50ZR17",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 57
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 57
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0065",
+      "kind": "tire",
+      "name": "ARISUN 265/60R18 110T (ZG06)",
+      "description": "ARISUN 265/60R18 110T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/60R18",
+      "specifications": {
+        "load_index": "110",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 58
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 58
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0066",
+      "kind": "tire",
+      "name": "ARISUN 265/70R17 115S (ZG06)",
+      "description": "ARISUN 265/70R17 115S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/70R17",
+      "specifications": {
+        "load_index": "115",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 59
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 59
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0068",
+      "kind": "tire",
+      "name": "ARISUN 235/45ZR18 98W XL (ZS03)",
+      "description": "ARISUN 235/45ZR18 98W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/45ZR18",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 60
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 60
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0069",
+      "kind": "tire",
+      "name": "ARISUN 245/35ZR20 95W XL (ZS03)",
+      "description": "ARISUN 245/35ZR20 95W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/35ZR20",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 61
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 61
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0070",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R20LT-12PR 119Q (ZG06)",
+      "description": "ARISUN 33×12.50R20LT-12PR 119Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R20LT",
+      "specifications": {
+        "load_index": "119",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "12PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 62
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 62
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0073",
+      "kind": "tire",
+      "name": "ARISUN 265/35ZR18 97W XL (ZS03)",
+      "description": "ARISUN 265/35ZR18 97W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "265/35ZR18",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 63
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 63
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0074",
+      "kind": "tire",
+      "name": "ARISUN 265/65R17 112S (ZG06)",
+      "description": "ARISUN 265/65R17 112S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/65R17",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 64
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 64
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0075",
+      "kind": "tire",
+      "name": "ARISUN 265/65R18 114T (ZG06)",
+      "description": "ARISUN 265/65R18 114T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/65R18",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 65
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 65
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0077",
+      "kind": "tire",
+      "name": "ARISUN 225/50R17 98W XL (ZS03)",
+      "description": "ARISUN 225/50R17 98W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/50R17",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 66
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 66
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0078",
+      "kind": "tire",
+      "name": "ARISUN 215/65R16C-8PR[WIN+ ZX25]109/107R (ZX25)",
+      "description": "ARISUN 215/65R16C-8PR[WIN+ ZX25]109/107R (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "215/65R16C",
+      "specifications": {
+        "load_index": "109/107",
+        "speed_rating": "R",
+        "tread_pattern": "ZX25",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 67
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 67
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0079",
+      "kind": "tire",
+      "name": "ARISUN 215/70R15C-8PR[WIN+ ZX25]109/107R (ZX25)",
+      "description": "ARISUN 215/70R15C-8PR[WIN+ ZX25]109/107R (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "215/70R15C",
+      "specifications": {
+        "load_index": "109/107",
+        "speed_rating": "R",
+        "tread_pattern": "ZX25",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 68
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 68
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0080",
+      "kind": "tire",
+      "name": "ARISUN 215/55R18 95V (ZG02)",
+      "description": "ARISUN 215/55R18 95V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "215/55R18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 69
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 69
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0081",
+      "kind": "tire",
+      "name": "ARISUN 195R14C-8PR[WIN+ ZX25]106/104Q (ZX25)",
+      "description": "ARISUN 195R14C-8PR[WIN+ ZX25]106/104Q (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "195R14C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "Q",
+        "tread_pattern": "ZX25",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 70
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 70
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0082",
+      "kind": "tire",
+      "name": "ARISUN 205/70R15C-8PR[WIN+ ZX25]106/104Q (ZX25)",
+      "description": "ARISUN 205/70R15C-8PR[WIN+ ZX25]106/104Q (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "205/70R15C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "Q",
+        "tread_pattern": "ZX25",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 71
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 71
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0086",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R20LT-10PR 114Q (ZG07)",
+      "description": "ARISUN 33×12.50R20LT-10PR 114Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R20LT",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 72
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 72
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0087",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R20LT-10PR 114Q (ZG08)",
+      "description": "ARISUN 33×12.50R20LT-10PR 114Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R20LT",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 73
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 73
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0089",
+      "kind": "tire",
+      "name": "ARISUN 235/50R18 101W XL (ZS03)",
+      "description": "ARISUN 235/50R18 101W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/50R18",
+      "specifications": {
+        "load_index": "101",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 74
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 74
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0090",
+      "kind": "tire",
+      "name": "ARISUN 225/40ZR18 92W (ZS03)",
+      "description": "ARISUN 225/40ZR18 92W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/40ZR18",
+      "specifications": {
+        "load_index": "92",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 75
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 75
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0091",
+      "kind": "tire",
+      "name": "ARISUN 245/70R16 111S (ZG06)",
+      "description": "ARISUN 245/70R16 111S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "245/70R16",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 76
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 76
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0093",
+      "kind": "tire",
+      "name": "ARISUN 35×12.50R20LT-10PR 121Q (ZG07)",
+      "description": "ARISUN 35×12.50R20LT-10PR 121Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "35×12.50R20LT",
+      "specifications": {
+        "load_index": "121",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 77
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 77
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0094",
+      "kind": "tire",
+      "name": "ARISUN LT285/55R20-10PR 122/119Q (ZG07)",
+      "description": "ARISUN LT285/55R20-10PR 122/119Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT285/55R20",
+      "specifications": {
+        "load_index": "122/119",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 78
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 78
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0095",
+      "kind": "tire",
+      "name": "ARISUN 225/50R18 95W (ZS03)",
+      "description": "ARISUN 225/50R18 95W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/50R18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 79
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 79
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0096",
+      "kind": "tire",
+      "name": "ARISUN LT245/75R16-10PR 120/116Q (ZG08)",
+      "description": "ARISUN LT245/75R16-10PR 120/116Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT245/75R16",
+      "specifications": {
+        "load_index": "120/116",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 80
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 80
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0097",
+      "kind": "tire",
+      "name": "ARISUN 235/60R18 103V (ZG02)",
+      "description": "ARISUN 235/60R18 103V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/60R18",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 81
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 81
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0098",
+      "kind": "tire",
+      "name": "ARISUN 245/40ZR18 97W (ZS03)",
+      "description": "ARISUN 245/40ZR18 97W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/40ZR18",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 82
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 82
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0099",
+      "kind": "tire",
+      "name": "ARISUN 245/40ZR20PR 99W (ZS03)",
+      "description": "ARISUN 245/40ZR20PR 99W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/40ZR20",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03",
+        "ply_rating": "20PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 83
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 83
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0100",
+      "kind": "tire",
+      "name": "ARISUN LT33×12.50R18LT-10PR 118Q (ZG07)",
+      "description": "ARISUN LT33×12.50R18LT-10PR 118Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT33×12.50R18LT",
+      "specifications": {
+        "load_index": "118",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 84
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 84
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0101",
+      "kind": "tire",
+      "name": "ARISUN 245/45ZR18 100W (ZS03)",
+      "description": "ARISUN 245/45ZR18 100W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/45ZR18",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 85
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 85
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0102",
+      "kind": "tire",
+      "name": "ARISUN 225/45ZR18 95W  XL (ZS03)",
+      "description": "ARISUN 225/45ZR18 95W  XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/45ZR18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 86
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 86
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0103",
+      "kind": "tire",
+      "name": "ARISUN 265/40ZR22PR 106W (ZS03) TL XL",
+      "description": "ARISUN 265/40ZR22PR 106W (ZS03) TL XL",
+      "brand": "ARISUN",
+      "tire_size": "265/40ZR22",
+      "specifications": {
+        "load_index": "106",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03",
+        "ply_rating": "22PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 87
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 87
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0104",
+      "kind": "tire",
+      "name": "ARISUN 225/60R17PR 99T (ZG02) TL",
+      "description": "ARISUN 225/60R17PR 99T (ZG02) TL",
+      "brand": "ARISUN",
+      "tire_size": "225/60R17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02",
+        "ply_rating": "17PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 88
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 88
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0105",
+      "kind": "tire",
+      "name": "ARISUN 245/40R19 98W (ZS03) TL XL",
+      "description": "ARISUN 245/40R19 98W (ZS03) TL XL",
+      "brand": "ARISUN",
+      "tire_size": "245/40R19",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 89
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 89
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0106",
+      "kind": "tire",
+      "name": "ARISUN LT285/75R16-10PR 126/123Q (ZG08)",
+      "description": "ARISUN LT285/75R16-10PR 126/123Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT285/75R16",
+      "specifications": {
+        "load_index": "126/123",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 90
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 90
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0107",
+      "kind": "tire",
+      "name": "ARISUN 215/60R16 95H (ZP01)",
+      "description": "ARISUN 215/60R16 95H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "215/60R16",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 91
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 91
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0108",
+      "kind": "tire",
+      "name": "ARISUN 225/70R16 103H (ZG02)",
+      "description": "ARISUN 225/70R16 103H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/70R16",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 92
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 92
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0109",
+      "kind": "tire",
+      "name": "ARISUN 205/40ZR17 84W (ZS03)",
+      "description": "ARISUN 205/40ZR17 84W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "205/40ZR17",
+      "specifications": {
+        "load_index": "84",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 93
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 93
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0110",
+      "kind": "tire",
+      "name": "ARISUN 245/75R16 111S (ZG06)",
+      "description": "ARISUN 245/75R16 111S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "245/75R16",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 94
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 94
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0111",
+      "kind": "tire",
+      "name": "ARISUN 255/45ZR18 103W (ZS03)",
+      "description": "ARISUN 255/45ZR18 103W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/45ZR18",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 95
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 95
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0112",
+      "kind": "tire",
+      "name": "ARISUN 235/75R15 109S (ZG06)",
+      "description": "ARISUN 235/75R15 109S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "235/75R15",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 96
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 96
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0113",
+      "kind": "tire",
+      "name": "ARISUN 205/45ZR17 88W (ZS03)",
+      "description": "ARISUN 205/45ZR17 88W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "205/45ZR17",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 97
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 97
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0114",
+      "kind": "tire",
+      "name": "ARISUN 255/60R18 112V (ZG02)",
+      "description": "ARISUN 255/60R18 112V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "255/60R18",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 98
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 98
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0115",
+      "kind": "tire",
+      "name": "ARISUN 235/55R19 101V (ZS03)",
+      "description": "ARISUN 235/55R19 101V (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/55R19",
+      "specifications": {
+        "load_index": "101",
+        "speed_rating": "V",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 99
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 99
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0116",
+      "kind": "tire",
+      "name": "ARISUN 215/55ZR17 98W XL (ZS03)",
+      "description": "ARISUN 215/55ZR17 98W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "215/55ZR17",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 100
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 100
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0117",
+      "kind": "tire",
+      "name": "ARISUN 245/45ZR20 103W XL (ZS03)",
+      "description": "ARISUN 245/45ZR20 103W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/45ZR20",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 101
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 101
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0118",
+      "kind": "tire",
+      "name": "ARISUN 255/40ZR19 100W XL (ZS03)",
+      "description": "ARISUN 255/40ZR19 100W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/40ZR19",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 102
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 102
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0119",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R22LT-10PR 109Q (ZG07)",
+      "description": "ARISUN 33×12.50R22LT-10PR 109Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R22LT",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 103
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 103
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0120",
+      "kind": "tire",
+      "name": "ARISUN 35×12.50R22LT-10PR 117Q (ZG07)",
+      "description": "ARISUN 35×12.50R22LT-10PR 117Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "35×12.50R22LT",
+      "specifications": {
+        "load_index": "117",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 104
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 104
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0121",
+      "kind": "tire",
+      "name": "ARISUN 235/40ZR19 96W XL (ZS03)",
+      "description": "ARISUN 235/40ZR19 96W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/40ZR19",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 105
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 105
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0122",
+      "kind": "tire",
+      "name": "ARISUN 245/45ZR19 102W XL (ZS03)",
+      "description": "ARISUN 245/45ZR19 102W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/45ZR19",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 106
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 106
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0123",
+      "kind": "tire",
+      "name": "ARISUN 275/40ZR19 105W XL (ZS03)",
+      "description": "ARISUN 275/40ZR19 105W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "275/40ZR19",
+      "specifications": {
+        "load_index": "105",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 107
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 107
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0124",
+      "kind": "tire",
+      "name": "ARISUN 255/35ZR19 96W XL (ZS03)",
+      "description": "ARISUN 255/35ZR19 96W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/35ZR19",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 108
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 108
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0125",
+      "kind": "tire",
+      "name": "ARISUN 215/55R16 93V (ZP01)",
+      "description": "ARISUN 215/55R16 93V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "215/55R16",
+      "specifications": {
+        "load_index": "93",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 109
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 109
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0126",
+      "kind": "tire",
+      "name": "ARISUN 235/75R15 105H (ZG02)",
+      "description": "ARISUN 235/75R15 105H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/75R15",
+      "specifications": {
+        "load_index": "105",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 110
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 110
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0127",
+      "kind": "tire",
+      "name": "ARISUN 235/60R17 102T (ZG02)",
+      "description": "ARISUN 235/60R17 102T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/60R17",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 111
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 111
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0128",
+      "kind": "tire",
+      "name": "ARISUN 225/55R18 98V (ZG02)",
+      "description": "ARISUN 225/55R18 98V (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R18",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "V",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 112
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 112
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0129",
+      "kind": "tire",
+      "name": "ARISUN 265/65R18 114T (ZG02)",
+      "description": "ARISUN 265/65R18 114T (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "265/65R18",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "T",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 113
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 113
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0130",
+      "kind": "tire",
+      "name": "ARISUN 205/45ZR16 87W XL (ZS03)",
+      "description": "ARISUN 205/45ZR16 87W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "205/45ZR16",
+      "specifications": {
+        "load_index": "87",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 114
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 114
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0131",
+      "kind": "tire",
+      "name": "ARISUN 225/45ZR17 94W XL (ZS03)",
+      "description": "ARISUN 225/45ZR17 94W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/45ZR17",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 115
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 115
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0132",
+      "kind": "tire",
+      "name": "ARISUN 245/45ZR17 99W (ZS03)",
+      "description": "ARISUN 245/45ZR17 99W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/45ZR17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 116
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 116
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0133",
+      "kind": "tire",
+      "name": "ARISUN 245/35ZR18 92W XL (ZS03)",
+      "description": "ARISUN 245/35ZR18 92W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/35ZR18",
+      "specifications": {
+        "load_index": "92",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 117
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 117
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0134",
+      "kind": "tire",
+      "name": "ARISUN 245/50ZR18 104W XL (ZS03)",
+      "description": "ARISUN 245/50ZR18 104W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "245/50ZR18",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 118
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 118
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0135",
+      "kind": "tire",
+      "name": "ARISUN 255/40ZR18 99W XL (ZS03)",
+      "description": "ARISUN 255/40ZR18 99W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/40ZR18",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 119
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 119
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0136",
+      "kind": "tire",
+      "name": "ARISUN 225/40ZR19 93W XL (ZS03)",
+      "description": "ARISUN 225/40ZR19 93W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/40ZR19",
+      "specifications": {
+        "load_index": "93",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 120
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 120
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0137",
+      "kind": "tire",
+      "name": "ARISUN 225/45ZR19 96W XL (ZS03)",
+      "description": "ARISUN 225/45ZR19 96W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/45ZR19",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 121
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 121
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0138",
+      "kind": "tire",
+      "name": "ARISUN 235/35ZR19 91W XL (ZS03)",
+      "description": "ARISUN 235/35ZR19 91W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/35ZR19",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 122
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 122
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0139",
+      "kind": "tire",
+      "name": "ARISUN 255/45ZR19 104W XL (ZS03)",
+      "description": "ARISUN 255/45ZR19 104W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/45ZR19",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 123
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 123
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0140",
+      "kind": "tire",
+      "name": "ARISUN 225/35ZR20 90W XL (ZS03)",
+      "description": "ARISUN 225/35ZR20 90W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "225/35ZR20",
+      "specifications": {
+        "load_index": "90",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 124
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 124
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0141",
+      "kind": "tire",
+      "name": "ARISUN 255/35ZR20 97W XL (ZS03)",
+      "description": "ARISUN 255/35ZR20 97W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/35ZR20",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 125
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 125
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0142",
+      "kind": "tire",
+      "name": "ARISUN 255/45ZR20 105W XL (ZS03)",
+      "description": "ARISUN 255/45ZR20 105W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "255/45ZR20",
+      "specifications": {
+        "load_index": "105",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 126
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 126
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0143",
+      "kind": "tire",
+      "name": "ARISUN 265/45ZR20 108W XL (ZS03)",
+      "description": "ARISUN 265/45ZR20 108W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "265/45ZR20",
+      "specifications": {
+        "load_index": "108",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 127
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 127
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0144",
+      "kind": "tire",
+      "name": "ARISUN 275/35ZR20 102W XL (ZS03)",
+      "description": "ARISUN 275/35ZR20 102W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "275/35ZR20",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 128
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 128
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0145",
+      "kind": "tire",
+      "name": "ARISUN 30×9.50R15LT-6PR 104S (ZG06)",
+      "description": "ARISUN 30×9.50R15LT-6PR 104S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "30×9.50R15LT",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 129
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 129
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0146",
+      "kind": "tire",
+      "name": "ARISUN LT235/75R15-6PR 104/101S (ZG06)",
+      "description": "ARISUN LT235/75R15-6PR 104/101S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT235/75R15",
+      "specifications": {
+        "load_index": "104/101",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 130
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 130
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0147",
+      "kind": "tire",
+      "name": "ARISUN 215/70R16 100S (ZG06)",
+      "description": "ARISUN 215/70R16 100S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "215/70R16",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 131
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 131
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0148",
+      "kind": "tire",
+      "name": "ARISUN 225/70R16PR 103S (ZG06)",
+      "description": "ARISUN 225/70R16PR 103S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "225/70R16",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 132
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 132
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0149",
+      "kind": "tire",
+      "name": "ARISUN 265/75R16 116S (ZG06)",
+      "description": "ARISUN 265/75R16 116S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "265/75R16",
+      "specifications": {
+        "load_index": "116",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 133
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 133
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0150",
+      "kind": "tire",
+      "name": "ARISUN 285/70R17 116T (ZG06)",
+      "description": "ARISUN 285/70R17 116T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "285/70R17",
+      "specifications": {
+        "load_index": "116",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 134
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 134
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0151",
+      "kind": "tire",
+      "name": "ARISUN LT285/70R17-10PR 126/123Q (ZG06)",
+      "description": "ARISUN LT285/70R17-10PR 126/123Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT285/70R17",
+      "specifications": {
+        "load_index": "126/123",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 135
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 135
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0152",
+      "kind": "tire",
+      "name": "ARISUN 255/55R18 109H XL (ZG06)",
+      "description": "ARISUN 255/55R18 109H XL (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "255/55R18",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "H",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 136
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 136
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0153",
+      "kind": "tire",
+      "name": "ARISUN 285/60R18 116T (ZG06)",
+      "description": "ARISUN 285/60R18 116T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "285/60R18",
+      "specifications": {
+        "load_index": "116",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 137
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 137
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0154",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R18LT-10PR 118Q (ZG06)",
+      "description": "ARISUN 33×12.50R18LT-10PR 118Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R18LT",
+      "specifications": {
+        "load_index": "118",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 138
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 138
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0155",
+      "kind": "tire",
+      "name": "ARISUN 35×12.50R18LT-10PR 123R (ZG06)",
+      "description": "ARISUN 35×12.50R18LT-10PR 123R (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "35×12.50R18LT",
+      "specifications": {
+        "load_index": "123",
+        "speed_rating": "R",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 139
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 139
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0156",
+      "kind": "tire",
+      "name": "ARISUN 275/60R20 115T (ZG06)",
+      "description": "ARISUN 275/60R20 115T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "275/60R20",
+      "specifications": {
+        "load_index": "115",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 140
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 140
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0157",
+      "kind": "tire",
+      "name": "ARISUN 285/50R20 116V XL (ZG06)",
+      "description": "ARISUN 285/50R20 116V XL (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "285/50R20",
+      "specifications": {
+        "load_index": "116",
+        "speed_rating": "V",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 141
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 141
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0158",
+      "kind": "tire",
+      "name": "ARISUN LT285/70R17-10PR 126/123Q (ZG07)",
+      "description": "ARISUN LT285/70R17-10PR 126/123Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT285/70R17",
+      "specifications": {
+        "load_index": "126/123",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 142
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 142
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0159",
+      "kind": "tire",
+      "name": "ARISUN LT275/65R18-10PR 123/120Q (ZG07)",
+      "description": "ARISUN LT275/65R18-10PR 123/120Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT275/65R18",
+      "specifications": {
+        "load_index": "123/120",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 143
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 143
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0160",
+      "kind": "tire",
+      "name": "ARISUN 30×9.50R15LT-6PR 104Q (ZG08)",
+      "description": "ARISUN 30×9.50R15LT-6PR 104Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "30×9.50R15LT",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 144
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 144
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0161",
+      "kind": "tire",
+      "name": "ARISUN 31×10.50R15LT-6PR 109Q (ZG08)",
+      "description": "ARISUN 31×10.50R15LT-6PR 109Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "31×10.50R15LT",
+      "specifications": {
+        "load_index": "109",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 145
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 145
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0162",
+      "kind": "tire",
+      "name": "ARISUN LT235/75R15-6PR 104/101Q (ZG08)",
+      "description": "ARISUN LT235/75R15-6PR 104/101Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT235/75R15",
+      "specifications": {
+        "load_index": "104/101",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 146
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 146
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0163",
+      "kind": "tire",
+      "name": "ARISUN LT265/75R16-10PR 123/120Q (ZG08)",
+      "description": "ARISUN LT265/75R16-10PR 123/120Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT265/75R16",
+      "specifications": {
+        "load_index": "123/120",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 147
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 147
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0164",
+      "kind": "tire",
+      "name": "ARISUN LT305/55R20-12PR 125/122Q (ZG08)",
+      "description": "ARISUN LT305/55R20-12PR 125/122Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT305/55R20",
+      "specifications": {
+        "load_index": "125/122",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "12PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 148
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 148
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0165",
+      "kind": "tire",
+      "name": "ARISUN 205/50R17 93W (ZS03)",
+      "description": "ARISUN 205/50R17 93W (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "205/50R17",
+      "specifications": {
+        "load_index": "93",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 149
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 149
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0166",
+      "kind": "tire",
+      "name": "ARISUN LT265/75R16-10PR 123/120S (ZG06)",
+      "description": "ARISUN LT265/75R16-10PR 123/120S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT265/75R16",
+      "specifications": {
+        "load_index": "123/120",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 150
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 150
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0167",
+      "kind": "tire",
+      "name": "ARISUN 225/60R17PR 99H (ZP01) TL",
+      "description": "ARISUN 225/60R17PR 99H (ZP01) TL",
+      "brand": "ARISUN",
+      "tire_size": "225/60R17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01",
+        "ply_rating": "17PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 151
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 151
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0168",
+      "kind": "tire",
+      "name": "ARISUN 175/65R14 82H (ZP11)",
+      "description": "ARISUN 175/65R14 82H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "175/65R14",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 152
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 152
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0169",
+      "kind": "tire",
+      "name": "ARISUN 175/70R14 84T (ZP11)",
+      "description": "ARISUN 175/70R14 84T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "175/70R14",
+      "specifications": {
+        "load_index": "84",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 153
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 153
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0170",
+      "kind": "tire",
+      "name": "ARISUN 185/60R14 82H (ZP11)",
+      "description": "ARISUN 185/60R14 82H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "185/60R14",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 154
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 154
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0171",
+      "kind": "tire",
+      "name": "ARISUN 185/65R14 86H (ZP11)",
+      "description": "ARISUN 185/65R14 86H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "185/65R14",
+      "specifications": {
+        "load_index": "86",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 155
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 155
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0172",
+      "kind": "tire",
+      "name": "ARISUN 185/70R14 88T (ZP11)",
+      "description": "ARISUN 185/70R14 88T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "185/70R14",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 156
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 156
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0173",
+      "kind": "tire",
+      "name": "ARISUN 195/70R14 91T (ZP11)",
+      "description": "ARISUN 195/70R14 91T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "195/70R14",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 157
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 157
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0174",
+      "kind": "tire",
+      "name": "ARISUN 205/70R14 95T (ZP11)",
+      "description": "ARISUN 205/70R14 95T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/70R14",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 158
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 158
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0175",
+      "kind": "tire",
+      "name": "ARISUN 185/60R15 84H (ZP11)",
+      "description": "ARISUN 185/60R15 84H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "185/60R15",
+      "specifications": {
+        "load_index": "84",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 159
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 159
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0176",
+      "kind": "tire",
+      "name": "ARISUN 185/65R15 88H (ZP11)",
+      "description": "ARISUN 185/65R15 88H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "185/65R15",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 160
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 160
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0177",
+      "kind": "tire",
+      "name": "ARISUN 195/55R15 85V (ZP11)",
+      "description": "ARISUN 195/55R15 85V (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "195/55R15",
+      "specifications": {
+        "load_index": "85",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 161
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 161
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0178",
+      "kind": "tire",
+      "name": "ARISUN 195/60R15 88H (ZP11)",
+      "description": "ARISUN 195/60R15 88H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "195/60R15",
+      "specifications": {
+        "load_index": "88",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 162
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 162
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0179",
+      "kind": "tire",
+      "name": "ARISUN 195/65R15 91H (ZP11)",
+      "description": "ARISUN 195/65R15 91H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "195/65R15",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 163
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 163
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0180",
+      "kind": "tire",
+      "name": "ARISUN 205/60R15 91H (ZP11)",
+      "description": "ARISUN 205/60R15 91H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/60R15",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 164
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 164
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0181",
+      "kind": "tire",
+      "name": "ARISUN 205/65R15 94H (ZP11)",
+      "description": "ARISUN 205/65R15 94H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/65R15",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 165
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 165
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0182",
+      "kind": "tire",
+      "name": "ARISUN 205/70R15 96H (ZP11)",
+      "description": "ARISUN 205/70R15 96H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/70R15",
+      "specifications": {
+        "load_index": "96",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 166
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 166
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0183",
+      "kind": "tire",
+      "name": "ARISUN 215/70R15 98H (ZP11)",
+      "description": "ARISUN 215/70R15 98H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "215/70R15",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 167
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 167
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0184",
+      "kind": "tire",
+      "name": "ARISUN 205/55R16 91V (ZP11)",
+      "description": "ARISUN 205/55R16 91V (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/55R16",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 168
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 168
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0185",
+      "kind": "tire",
+      "name": "ARISUN 205/60R16 92H (ZP11)",
+      "description": "ARISUN 205/60R16 92H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/60R16",
+      "specifications": {
+        "load_index": "92",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 169
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 169
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0186",
+      "kind": "tire",
+      "name": "ARISUN 205/65R16 95H (ZP11)",
+      "description": "ARISUN 205/65R16 95H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "205/65R16",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 170
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 170
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0187",
+      "kind": "tire",
+      "name": "ARISUN 215/60R16 95H (ZP11)",
+      "description": "ARISUN 215/60R16 95H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "215/60R16",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 171
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 171
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0188",
+      "kind": "tire",
+      "name": "ARISUN 215/65R16 98H (ZP11)",
+      "description": "ARISUN 215/65R16 98H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "215/65R16",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 172
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 172
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0189",
+      "kind": "tire",
+      "name": "ARISUN 225/60R16 98H (ZP11)",
+      "description": "ARISUN 225/60R16 98H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/60R16",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 173
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 173
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0190",
+      "kind": "tire",
+      "name": "ARISUN 225/65R16 100H (ZP11)",
+      "description": "ARISUN 225/65R16 100H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/65R16",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 174
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 174
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0191",
+      "kind": "tire",
+      "name": "ARISUN 235/60R16 100H (ZP11)",
+      "description": "ARISUN 235/60R16 100H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/60R16",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 175
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 175
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0192",
+      "kind": "tire",
+      "name": "ARISUN 235/65R16 103H (ZP11)",
+      "description": "ARISUN 235/65R16 103H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R16",
+      "specifications": {
+        "load_index": "103",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 176
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 176
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0193",
+      "kind": "tire",
+      "name": "ARISUN 215/55R17 94V (ZP11)",
+      "description": "ARISUN 215/55R17 94V (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "215/55R17",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 177
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 177
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0194",
+      "kind": "tire",
+      "name": "ARISUN 225/50R17 94V (ZP11)",
+      "description": "ARISUN 225/50R17 94V (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/50R17",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 178
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 178
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0195",
+      "kind": "tire",
+      "name": "ARISUN 225/55R17 97H (ZP11)",
+      "description": "ARISUN 225/55R17 97H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/55R17",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 179
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 179
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0196",
+      "kind": "tire",
+      "name": "ARISUN 225/60R17 99H (ZP11)",
+      "description": "ARISUN 225/60R17 99H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/60R17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 180
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 180
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0197",
+      "kind": "tire",
+      "name": "ARISUN 225/65R17 102T (ZP11)",
+      "description": "ARISUN 225/65R17 102T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/65R17",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 181
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 181
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0198",
+      "kind": "tire",
+      "name": "ARISUN 235/55R17 99H (ZP11)",
+      "description": "ARISUN 235/55R17 99H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/55R17",
+      "specifications": {
+        "load_index": "99",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 182
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 182
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0199",
+      "kind": "tire",
+      "name": "ARISUN 235/65R17 104H (ZP11)",
+      "description": "ARISUN 235/65R17 104H (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R17",
+      "specifications": {
+        "load_index": "104",
+        "speed_rating": "H",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 183
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 183
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0200",
+      "kind": "tire",
+      "name": "ARISUN 225/40R18 92V XL (ZP11)",
+      "description": "ARISUN 225/40R18 92V XL (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/40R18",
+      "specifications": {
+        "load_index": "92",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 184
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 184
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0201",
+      "kind": "tire",
+      "name": "ARISUN 225/45R18 95V XL (ZP11)",
+      "description": "ARISUN 225/45R18 95V XL (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "225/45R18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 185
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 185
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0202",
+      "kind": "tire",
+      "name": "ARISUN 235/45R18 98VXL (ZP11)",
+      "description": "ARISUN 235/45R18 98VXL (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/45R18",
+      "specifications": {
+        "load_index": "98",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 186
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 186
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0203",
+      "kind": "tire",
+      "name": "ARISUN 235/50R18 97V (ZP11)",
+      "description": "ARISUN 235/50R18 97V (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/50R18",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 187
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 187
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0204",
+      "kind": "tire",
+      "name": "ARISUN 235/65R18 106T (ZP11)",
+      "description": "ARISUN 235/65R18 106T (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R18",
+      "specifications": {
+        "load_index": "106",
+        "speed_rating": "T",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 188
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 188
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0205",
+      "kind": "tire",
+      "name": "ARISUN 245/45R18 100V XL (ZP11)",
+      "description": "ARISUN 245/45R18 100V XL (ZP11)",
+      "brand": "ARISUN",
+      "tire_size": "245/45R18",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "V",
+        "tread_pattern": "ZP11"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 189
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 189
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0206",
+      "kind": "tire",
+      "name": "ARISUN 10.00R20 (CM998) 149/146J 18PR",
+      "description": "ARISUN 10.00R20 (CM998) 149/146J 18PR",
+      "brand": "ARISUN",
+      "tire_size": "10.00R20",
+      "specifications": {
+        "load_index": "149/146",
+        "speed_rating": "J",
+        "tread_pattern": "CM998",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 190
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 190
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0207",
+      "kind": "tire",
+      "name": "ARISUN LT225/75R16-10PR 115/112S (ZG06)",
+      "description": "ARISUN LT225/75R16-10PR 115/112S (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT225/75R16",
+      "specifications": {
+        "load_index": "115/112",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 191
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 191
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0210",
+      "kind": "tire",
+      "name": "37×10.50-16-8PR [M8085] 124L WESTLAKE",
+      "description": "37×10.50-16-8PR [M8085] 124L WESTLAKE",
+      "brand": "WESTLAKE",
+      "tire_size": "37×10.50-16",
+      "specifications": {
+        "load_index": "124",
+        "speed_rating": "L",
+        "tread_pattern": "M8085",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 192
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 192
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0211",
+      "kind": "tire",
+      "name": "35×12.5-16-8PR [M8085] WESTLAKE TL",
+      "description": "35×12.5-16-8PR [M8085] WESTLAKE TL",
+      "brand": "WESTLAKE",
+      "tire_size": "35×12.5-16",
+      "specifications": {
+        "tread_pattern": "M8085",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 193
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 193
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0212",
+      "kind": "tire",
+      "name": "ARISUN 275/30ZR20 97Y XL (ZS03)",
+      "description": "ARISUN 275/30ZR20 97Y XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "275/30ZR20",
+      "specifications": {
+        "load_index": "97",
+        "speed_rating": "Y",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 194
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 194
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0213",
+      "kind": "tire",
+      "name": "ARISUN 225/40R18 92V XL (ZP01)",
+      "description": "ARISUN 225/40R18 92V XL (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/40R18",
+      "specifications": {
+        "load_index": "92",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 195
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 195
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0214",
+      "kind": "tire",
+      "name": "ARISUN 225/45R18 95V XL (ZP01)",
+      "description": "ARISUN 225/45R18 95V XL (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/45R18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 196
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 196
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0215",
+      "kind": "tire",
+      "name": "ARISUN 235/55R20 102H (ZG02)",
+      "description": "ARISUN 235/55R20 102H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/55R20",
+      "specifications": {
+        "load_index": "102",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 197
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 197
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0216",
+      "kind": "tire",
+      "name": "ARISUN 235/50R17 100W XL (ZS03)",
+      "description": "ARISUN 235/50R17 100W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "235/50R17",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 198
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 198
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0217",
+      "kind": "tire",
+      "name": "ARISUN 275/65R18 116T (ZG06)",
+      "description": "ARISUN 275/65R18 116T (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "275/65R18",
+      "specifications": {
+        "load_index": "116",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 199
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 199
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0218",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R22LT-12PR 114Q (ZG08)",
+      "description": "ARISUN 33×12.50R22LT-12PR 114Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R22LT",
+      "specifications": {
+        "load_index": "114",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "12PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 200
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 200
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0219",
+      "kind": "tire",
+      "name": "35×12.5-15-8PR [M8085] WESTLAKE TL",
+      "description": "35×12.5-15-8PR [M8085] WESTLAKE TL",
+      "brand": "WESTLAKE",
+      "tire_size": "35×12.5-15",
+      "specifications": {
+        "tread_pattern": "M8085",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 201
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 201
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0220",
+      "kind": "tire",
+      "name": "ARISUN 35×12.50R20LT-10PR 121Q (ZG07) TL",
+      "description": "ARISUN 35×12.50R20LT-10PR 121Q (ZG07) TL",
+      "brand": "ARISUN",
+      "tire_size": "35×12.50R20LT",
+      "specifications": {
+        "load_index": "121",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 202
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 202
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0221",
+      "kind": "tire",
+      "name": "ARISUN 185/55R15 82V (ZP01)",
+      "description": "ARISUN 185/55R15 82V (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "185/55R15",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "V",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 203
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 203
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0222",
+      "kind": "tire",
+      "name": "ARISUN 245/70R16 111S (ZG06) ตัวหนังสือขาว",
+      "description": "ARISUN 245/70R16 111S (ZG06) ตัวหนังสือขาว",
+      "brand": "ARISUN",
+      "tire_size": "245/70R16",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 204
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 204
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0223",
+      "kind": "tire",
+      "name": "ARISUN 265/65R17 112S (ZG06) ตัวหนังสือขาว",
+      "description": "ARISUN 265/65R17 112S (ZG06) ตัวหนังสือขาว",
+      "brand": "ARISUN",
+      "tire_size": "265/65R17",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 205
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 205
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0224",
+      "kind": "tire",
+      "name": "ARISUN 195/60R16PR 89H (RP76+)",
+      "description": "ARISUN 195/60R16PR 89H (RP76+)",
+      "brand": "ARISUN",
+      "tire_size": "195/60R16",
+      "specifications": {
+        "load_index": "89",
+        "speed_rating": "H",
+        "tread_pattern": "RP76+",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 206
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 206
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0225",
+      "kind": "tire",
+      "name": "ARISUN 265/60R18 110T (ZG06) ตัวหนังสือขาว",
+      "description": "ARISUN 265/60R18 110T (ZG06) ตัวหนังสือขาว",
+      "brand": "ARISUN",
+      "tire_size": "265/60R18",
+      "specifications": {
+        "load_index": "110",
+        "speed_rating": "T",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 207
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 207
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0226",
+      "kind": "tire",
+      "name": "ARISUN 265/70R16 112S (ZG06) ตัวหนังสือขาว",
+      "description": "ARISUN 265/70R16 112S (ZG06) ตัวหนังสือขาว",
+      "brand": "ARISUN",
+      "tire_size": "265/70R16",
+      "specifications": {
+        "load_index": "112",
+        "speed_rating": "S",
+        "tread_pattern": "ZG06"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 208
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 208
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0227",
+      "kind": "tire",
+      "name": "ARISUN LT265/70R17-10PR 123/120Q (ZG07)",
+      "description": "ARISUN LT265/70R17-10PR 123/120Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT265/70R17",
+      "specifications": {
+        "load_index": "123/120",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 209
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 209
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0228",
+      "kind": "tire",
+      "name": "ARISUN 225/65R16 100H (ZP01)",
+      "description": "ARISUN 225/65R16 100H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "225/65R16",
+      "specifications": {
+        "load_index": "100",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 210
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 210
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0229",
+      "kind": "tire",
+      "name": "ARISUN 235/65R18 106H (ZG02)",
+      "description": "ARISUN 235/65R18 106H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R18",
+      "specifications": {
+        "load_index": "106",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 211
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 211
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0230",
+      "kind": "tire",
+      "name": "ARISUN 33×12.50R17LT-10PR 120Q (ZG06)",
+      "description": "ARISUN 33×12.50R17LT-10PR 120Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "33×12.50R17LT",
+      "specifications": {
+        "load_index": "120",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 212
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 212
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0231",
+      "kind": "tire",
+      "name": "ARISUN LT245/70R16-10PR 118/115Q (ZG07)",
+      "description": "ARISUN LT245/70R16-10PR 118/115Q (ZG07)",
+      "brand": "ARISUN",
+      "tire_size": "LT245/70R16",
+      "specifications": {
+        "load_index": "118/115",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG07",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 213
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 213
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0232",
+      "kind": "tire",
+      "name": "ARISUN 255/70R16 111H (ZG02)",
+      "description": "ARISUN 255/70R16 111H (ZG02)",
+      "brand": "ARISUN",
+      "tire_size": "255/70R16",
+      "specifications": {
+        "load_index": "111",
+        "speed_rating": "H",
+        "tread_pattern": "ZG02"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 214
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 214
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0233",
+      "kind": "tire",
+      "name": "ARISUN 215/40ZR18 89W XL (ZS03)",
+      "description": "ARISUN 215/40ZR18 89W XL (ZS03)",
+      "brand": "ARISUN",
+      "tire_size": "215/40ZR18",
+      "specifications": {
+        "load_index": "89",
+        "speed_rating": "W",
+        "tread_pattern": "ZS03"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 215
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 215
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0234",
+      "kind": "tire",
+      "name": "ARISUN LT315/75R16-10PR 127/124Q (ZG06)",
+      "description": "ARISUN LT315/75R16-10PR 127/124Q (ZG06)",
+      "brand": "ARISUN",
+      "tire_size": "LT315/75R16",
+      "specifications": {
+        "load_index": "127/124",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG06",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 216
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 216
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0235",
+      "kind": "tire",
+      "name": "ARISUN LT255/75R17-6PR 111/108Q (ZG08)",
+      "description": "ARISUN LT255/75R17-6PR 111/108Q (ZG08)",
+      "brand": "ARISUN",
+      "tire_size": "LT255/75R17",
+      "specifications": {
+        "load_index": "111/108",
+        "speed_rating": "Q",
+        "tread_pattern": "ZG08",
+        "ply_rating": "6PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 217
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 217
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0236",
+      "kind": "tire",
+      "name": "ARISUN 225/75R15C-8PR WIN+ 116/114Q (ZX25)",
+      "description": "ARISUN 225/75R15C-8PR WIN+ 116/114Q (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "225/75R15C",
+      "specifications": {
+        "load_index": "116/114",
+        "speed_rating": "Q",
+        "tread_pattern": "ZX25",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 218
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 218
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0237",
+      "kind": "tire",
+      "name": "ARISUN 235/65R16C-10PR WIN+ 118/116R (ZX25)",
+      "description": "ARISUN 235/65R16C-10PR WIN+ 118/116R (ZX25)",
+      "brand": "ARISUN",
+      "tire_size": "235/65R16C",
+      "specifications": {
+        "load_index": "118/116",
+        "speed_rating": "R",
+        "tread_pattern": "ZX25",
+        "ply_rating": "10PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 219
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 219
+        }
+      ]
+    },
+    {
+      "sku": "ZC-PCR0238",
+      "kind": "tire",
+      "name": "ARISUN 175/65R15 84H (ZP01)",
+      "description": "ARISUN 175/65R15 84H (ZP01)",
+      "brand": "ARISUN",
+      "tire_size": "175/65R15",
+      "specifications": {
+        "load_index": "84",
+        "speed_rating": "H",
+        "tread_pattern": "ZP01"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 220
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 220
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0001",
+      "kind": "tire",
+      "name": "Arisun 235/75R17.5 (143/141J) 16PR AS673 ( AS673)",
+      "description": "Arisun 235/75R17.5 (143/141J) 16PR AS673 ( AS673)",
+      "brand": "ARISUN",
+      "tire_size": "235/75R17.5",
+      "specifications": {
+        "load_index": "143/141",
+        "speed_rating": "J",
+        "tread_pattern": "AS673",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 221
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 221
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0004",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143L) 16PR AS673 ( AS673)",
+      "description": "Arisun 11R22.5 (146/143L) 16PR AS673 ( AS673)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "L",
+        "tread_pattern": "AS673",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 222
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 222
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0005",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143L) 16PR AS600 ( AS600)",
+      "description": "Arisun 11R22.5 (146/143L) 16PR AS600 ( AS600)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "L",
+        "tread_pattern": "AS600",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 223
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 223
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0008",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143M) 16PR ( AZ682)",
+      "description": "Arisun 11R22.5 (146/143M) 16PR ( AZ682)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "M",
+        "tread_pattern": "AZ682",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 224
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 224
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0009",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143M) 16PR AZ926 ( AZ926)",
+      "description": "Arisun 11R22.5 (146/143M) 16PR AZ926 ( AZ926)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "M",
+        "tread_pattern": "AZ926",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 225
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 225
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0010",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143L) 16PR AS600+",
+      "description": "Arisun 11R22.5 (146/143L) 16PR AS600+",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "L",
+        "tread_pattern": "AS600",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 226
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 226
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0011",
+      "kind": "tire",
+      "name": "Arisun 275/70R22.5 (148/145L) 16PR AS673 ( AS673)",
+      "description": "Arisun 275/70R22.5 (148/145L) 16PR AS673 ( AS673)",
+      "brand": "ARISUN",
+      "tire_size": "275/70R22.5",
+      "specifications": {
+        "load_index": "148/145",
+        "speed_rating": "L",
+        "tread_pattern": "AS673",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 227
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 227
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0012",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (148/145L) 16PR AS698",
+      "description": "Arisun 11R22.5 (148/145L) 16PR AS698",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "148/145",
+        "speed_rating": "L",
+        "tread_pattern": "AS698",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 228
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 228
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0013",
+      "kind": "tire",
+      "name": "Arisun 295/80R22.5 (152/149M) 18PR AZ565+ ( AZ565+)",
+      "description": "Arisun 295/80R22.5 (152/149M) 18PR AZ565+ ( AZ565+)",
+      "brand": "ARISUN",
+      "tire_size": "295/80R22.5",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "M",
+        "tread_pattern": "AZ565+",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 229
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 229
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0014",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (149/146L) 18PR AS673",
+      "description": "Arisun 11R22.5 (149/146L) 18PR AS673",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "149/146",
+        "speed_rating": "L",
+        "tread_pattern": "AS673",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 230
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 230
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0015",
+      "kind": "tire",
+      "name": "Arisun 215/75R17.5 (135/133J) 16PR AS673 ( AS673)",
+      "description": "Arisun 215/75R17.5 (135/133J) 16PR AS673 ( AS673)",
+      "brand": "ARISUN",
+      "tire_size": "215/75R17.5",
+      "specifications": {
+        "load_index": "135/133",
+        "speed_rating": "J",
+        "tread_pattern": "AS673",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 231
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 231
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0020",
+      "kind": "tire",
+      "name": "Arisun 295/80R22.5 (152/149L) 18PR AZ676 ( AZ676)",
+      "description": "Arisun 295/80R22.5 (152/149L) 18PR AZ676 ( AZ676)",
+      "brand": "ARISUN",
+      "tire_size": "295/80R22.5",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "L",
+        "tread_pattern": "AZ676",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 232
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 232
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0021",
+      "kind": "tire",
+      "name": "Arisun 11R22.5-16PR (148/145L) AS698",
+      "description": "Arisun 11R22.5-16PR (148/145L) AS698",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "148/145",
+        "speed_rating": "L",
+        "tread_pattern": "AS698",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 233
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 233
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0022",
+      "kind": "tire",
+      "name": "TBB 11R22.5 THA20 148/148M 16PR",
+      "description": "TBB 11R22.5 THA20 148/148M 16PR",
+      "brand": "TBB",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "148/148",
+        "speed_rating": "M",
+        "tread_pattern": "THA20",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 234
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 234
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0023",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 16PR (149/146L) AS673+ (Performance)",
+      "description": "Arisun 11R22.5 16PR (149/146L) AS673+ (Performance)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "149/146",
+        "speed_rating": "L",
+        "tread_pattern": "AS673",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 235
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 235
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0024",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (149/146L) 18PR (AS673+)",
+      "description": "Arisun 11R22.5 (149/146L) 18PR (AS673+)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "149/146",
+        "speed_rating": "L",
+        "tread_pattern": "AS673+",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 236
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 236
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0025",
+      "kind": "tire",
+      "name": "Arisun 295/80R22.5 (152/149M) 18PR AS665 (AS665)",
+      "description": "Arisun 295/80R22.5 (152/149M) 18PR AS665 (AS665)",
+      "brand": "ARISUN",
+      "tire_size": "295/80R22.5",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "M",
+        "tread_pattern": "AS665",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 237
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 237
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0026",
+      "kind": "tire",
+      "name": "Arisun 9.5R17.5 (143/141J) 18PR AS698 (AS698)",
+      "description": "Arisun 9.5R17.5 (143/141J) 18PR AS698 (AS698)",
+      "brand": "ARISUN",
+      "tire_size": "9.5R17.5",
+      "specifications": {
+        "load_index": "143/141",
+        "speed_rating": "J",
+        "tread_pattern": "AS698",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 238
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 238
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0027",
+      "kind": "tire",
+      "name": "ARISUN TL 11R22.5-16PR(146/143J)[AL372]",
+      "description": "ARISUN TL 11R22.5-16PR(146/143J)[AL372]",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "J",
+        "tread_pattern": "AL372",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 239
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 239
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0028",
+      "kind": "tire",
+      "name": "ARISUN TL 295/80R22.5-18PR(152/149M)[AD733]",
+      "description": "ARISUN TL 295/80R22.5-18PR(152/149M)[AD733]",
+      "brand": "ARISUN",
+      "tire_size": "295/80R22.5",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "M",
+        "tread_pattern": "AD733",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 240
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 240
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0029",
+      "kind": "tire",
+      "name": "ARISUN TL 315/80R22.5-18PR(154/151L)[MD777]",
+      "description": "ARISUN TL 315/80R22.5-18PR(154/151L)[MD777]",
+      "brand": "ARISUN",
+      "tire_size": "315/80R22.5",
+      "specifications": {
+        "load_index": "154/151",
+        "speed_rating": "L",
+        "tread_pattern": "MD777",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 241
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 241
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0030",
+      "kind": "tire",
+      "name": "ARISUN TL 295/80R22.5-18PR(152/149M)[AS668]",
+      "description": "ARISUN TL 295/80R22.5-18PR(152/149M)[AS668]",
+      "brand": "ARISUN",
+      "tire_size": "295/80R22.5",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "M",
+        "tread_pattern": "AS668",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 242
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 242
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TBR0031",
+      "kind": "tire",
+      "name": "Arisun 11R22.5 (146/143L) 18PR AS600 ( AS600)",
+      "description": "Arisun 11R22.5 (146/143L) 18PR AS600 ( AS600)",
+      "brand": "ARISUN",
+      "tire_size": "11R22.5",
+      "specifications": {
+        "load_index": "146/143",
+        "speed_rating": "L",
+        "tread_pattern": "AS600",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 243
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 243
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-1",
+      "kind": "tire",
+      "name": "TRAZANO 225/70 R15 C-8PR (H188) 112/110R",
+      "description": "TRAZANO 225/70 R15 C-8PR (H188) 112/110R",
+      "brand": "TRAZANO",
+      "tire_size": "225/70R15",
+      "specifications": {
+        "load_index": "112/110",
+        "speed_rating": "R",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 244
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 244
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-10",
+      "kind": "tire",
+      "name": "TRAZANO 195/50R15PR (SA57) 82V",
+      "description": "TRAZANO 195/50R15PR (SA57) 82V",
+      "brand": "TRAZANO",
+      "tire_size": "195/50R15",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "V",
+        "tread_pattern": "SA57",
+        "ply_rating": "15PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 245
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 245
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-11",
+      "kind": "tire",
+      "name": "TRAZANO&SET2 12.00R24-20PR(160/157K)[CM913A]",
+      "description": "TRAZANO&SET2 12.00R24-20PR(160/157K)[CM913A]",
+      "brand": "TRAZANO",
+      "tire_size": "12.00R24",
+      "specifications": {
+        "load_index": "160/157",
+        "speed_rating": "K",
+        "tread_pattern": "CM913A",
+        "ply_rating": "20PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 246
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 246
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-12",
+      "kind": "tire",
+      "name": "TRAZANO TL TAXI 195R14C-8PR[H179]106/104Q",
+      "description": "TRAZANO TL TAXI 195R14C-8PR[H179]106/104Q",
+      "brand": "TRAZANO",
+      "tire_size": "195R14C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "Q",
+        "tread_pattern": "H179",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 247
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 247
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-13",
+      "kind": "tire",
+      "name": "TRAZANO&SET 11.00R20-18PR(152/149K)[AZ850]",
+      "description": "TRAZANO&SET 11.00R20-18PR(152/149K)[AZ850]",
+      "brand": "TRAZANO",
+      "tire_size": "11.00R20",
+      "specifications": {
+        "load_index": "152/149",
+        "speed_rating": "K",
+        "tread_pattern": "AZ850",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 248
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 248
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-14",
+      "kind": "tire",
+      "name": "TRAZANO 155R12C-8PR[H188]88/86Q",
+      "description": "TRAZANO 155R12C-8PR[H188]88/86Q",
+      "brand": "TRAZANO",
+      "tire_size": "155R12C",
+      "specifications": {
+        "load_index": "88/86",
+        "speed_rating": "Q",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 249
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 249
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-15",
+      "kind": "tire",
+      "name": "TRAZANO 195R15C-8PR 106/104R (H188)",
+      "description": "TRAZANO 195R15C-8PR 106/104R (H188)",
+      "brand": "TRAZANO",
+      "tire_size": "195R15C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "R",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 250
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 250
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-2",
+      "kind": "tire",
+      "name": "TRAZANO 215/70R15 C-8PR (H188) 109/107R",
+      "description": "TRAZANO 215/70R15 C-8PR (H188) 109/107R",
+      "brand": "TRAZANO",
+      "tire_size": "215/70R15",
+      "specifications": {
+        "load_index": "109/107",
+        "speed_rating": "R",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 251
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 251
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-3",
+      "kind": "tire",
+      "name": "TRAZANO 165R13C-8PR (H188) 94/93S",
+      "description": "TRAZANO 165R13C-8PR (H188) 94/93S",
+      "brand": "TRAZANO",
+      "tire_size": "165R13C",
+      "specifications": {
+        "load_index": "94/93",
+        "speed_rating": "S",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 252
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 252
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-4",
+      "kind": "tire",
+      "name": "TRAZANO 195R14C-8PR (H188) 106/104Q",
+      "description": "TRAZANO 195R14C-8PR (H188) 106/104Q",
+      "brand": "TRAZANO",
+      "tire_size": "195R14C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "Q",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 253
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 253
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-5",
+      "kind": "tire",
+      "name": "TRAZANO 205/55R16PR (SA57) 94W",
+      "description": "TRAZANO 205/55R16PR (SA57) 94W",
+      "brand": "TRAZANO",
+      "tire_size": "205/55R16",
+      "specifications": {
+        "load_index": "94",
+        "speed_rating": "W",
+        "tread_pattern": "SA57",
+        "ply_rating": "16PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 254
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 254
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-6",
+      "kind": "tire",
+      "name": "TRAZANO 195R14C-8PR (H188) 106/104Q (WHITE)",
+      "description": "TRAZANO 195R14C-8PR (H188) 106/104Q (WHITE)",
+      "brand": "TRAZANO",
+      "tire_size": "195R14C",
+      "specifications": {
+        "load_index": "106/104",
+        "speed_rating": "Q",
+        "tread_pattern": "H188",
+        "ply_rating": "8PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 255
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 255
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-7",
+      "kind": "tire",
+      "name": "TRAZANO 215/45ZR17PR (SA57) 91W",
+      "description": "TRAZANO 215/45ZR17PR (SA57) 91W",
+      "brand": "TRAZANO",
+      "tire_size": "215/45ZR17",
+      "specifications": {
+        "load_index": "91",
+        "speed_rating": "W",
+        "tread_pattern": "SA57",
+        "ply_rating": "17PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 256
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 256
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-8",
+      "kind": "tire",
+      "name": "TRAZANO 235/40ZR18PR (SA57) 95W",
+      "description": "TRAZANO 235/40ZR18PR (SA57) 95W",
+      "brand": "TRAZANO",
+      "tire_size": "235/40ZR18",
+      "specifications": {
+        "load_index": "95",
+        "speed_rating": "W",
+        "tread_pattern": "SA57",
+        "ply_rating": "18PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 257
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 257
+        }
+      ]
+    },
+    {
+      "sku": "ZC-TRAZANO-9",
+      "kind": "tire",
+      "name": "TRAZANO 185/55R15PR (SA57) 82V",
+      "description": "TRAZANO 185/55R15PR (SA57) 82V",
+      "brand": "TRAZANO",
+      "tire_size": "185/55R15",
+      "specifications": {
+        "load_index": "82",
+        "speed_rating": "V",
+        "tread_pattern": "SA57",
+        "ply_rating": "15PR"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด.xlsx",
+          "sheet": "Sheet1",
+          "row": 258
+        },
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "Sheet1",
+          "row": 258
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00003",
+      "kind": "charger",
+      "name": "AUTEL 22kW no LCD Maxi EU AC W22-C5-DG 22kW",
+      "description": "AUTEL 22kW no LCD Maxi EU AC W22-C5-DG 22kW, 3-Phases 32A Tethered_DG (106000013)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "22",
+        "phase": "3-Phases",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 2
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00004",
+      "kind": "charger",
+      "name": "AUTEL 22kW_LCD Maxi EU AC W22-C5-4G-L-M 22kW",
+      "description": "AUTEL 22kW_LCD Maxi EU AC W22-C5-4G-L-M 22kW,3 Phases 32A Tethered with 4G, LCD Screen_DG (106000061)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "22",
+        "phase": "3 Phases",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 3
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00005",
+      "kind": "charger",
+      "name": "AUTEL MaxiCharger DF120 (New Model)",
+      "description": "AUTEL MaxiCharger DF120 (New Model): Output Power 120 kW, Dual CCS2 charging gun(200A) 15.6-inch LCD Touch Screen, Cable Length 5.5 m. Dimensions (H×W×D) 1950×820×600mm,Peak Efficiency >=96.5%, Power Factor >= 0.99, THDi =<5% Output Voltage 150V-950V, Input frequency 50Hz,IP55, IK10, 4G,Wifi&Ethernet, OTA Update Via Portal",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "120",
+        "connector": "CCS2",
+        "cable_length": "5.5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 4
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00007",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DS400",
+      "description": "Autel MaxiCharger DS400, Output power 400kW, Hi-power Cabinet (N+1), Earhing System : 3Phase+PE, Peak Efficiency: 96%, Input votage 3-phase 400V AC ±10% (2 Routes), Power Factor ≥0.99, THDi <5%, Dimensions 782mm x 782mm x 2150mm, Double SIM 4G, Wi- Fi, Ethernet, IP54&IK10, OTA updates via web portal, FTP, FTPS, HTTPS, ISO/IEC 15118 with PnC, OCPP 1.6 J (OCPP 2.0.1 Optional) (40kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "400",
+        "phase": "3Phase+PE",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 5
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00008",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DS480",
+      "description": "Autel MaxiCharger DS480, Output power 480kW, Hi-power Cabinet (N+1), Earhing System : 3Phase+PE, Peak Efficiency: 96%, Input votage 3-phase 400V AC ±10% (2 Routes), Power Factor ≥0.99, THDi <5%, Dimensions 782mm x 782mm x 2150mm, Double SIM 4G, Wi- Fi, Ethernet, IP54&IK10, OTA updates via web portal, FTP, FTPS, HTTPS, ISO/IEC 15118 with PnC, OCPP 1.6 J (OCPP 2.0.1 Optional) (40kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "480",
+        "phase": "3Phase+PE",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 6
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00009",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DC50kW Gen 2  Compact Stand",
+      "description": "Autel MaxiCharger DC50kW Gen 2  Compact Stand, simultaneous charging of 2 vehicles, 21.5-inch LCD touch screen ( 1920*1080), 3-phase 400V AC±10%, IP54; IK10, efficiency≥96%, Dimensions (HxWxD) 1000x550x265 mm, 4G, Wi-Fi, Ethernet, APP, RFID Card, OTA Updates via the web portal",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "phase": "3-phase",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 7
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00017",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DS360",
+      "description": "Autel MaxiCharger DS360, Output power 360kW, Hi-power Cabinet (N+1), Earhing System : 3Phase+PE, Peak Efficiency: 96%, Input votage 3-phase 400V AC ±10% (2 Routes), Power Factor ≥0.99, THDi <5%, Dimensions 782mm x 782mm x 2150mm, Double SIM 4G, Wi- Fi, Ethernet, IP54&IK10, OTA updates via web portal, FTP, FTPS, HTTPS, ISO/IEC 15118 with PnC, OCPP 1.6 J (OCPP 2.0.1 Optional) (40kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "360",
+        "phase": "3Phase+PE",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 8
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00021",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DS600L Liquid-cooled",
+      "description": "Autel MaxiCharger DS600L Liquid-cooled, Output power 600kW, Hi-power Cabinet (N+1), Earhing System : 3Phases+PE, Peak Efficiency: 97%, Input votage 3-phase 400V AC ±10%, Power Factor ≥0.99, THDi <3%, Dimensions 900mm x 1050mm x 2250mm, Double SIM 4G/5G, Wi- Fi, Ethernet, IP55&IK10, Anti-corrosion Degree: C5-M, OTA updates via web portal, FTP, FTPS, HTTPS, OCPP 1.6 J (OCPP 2.0.1 Optional) (60kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "600",
+        "phase": "3Phases+PE",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 9
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00023",
+      "kind": "charger",
+      "name": "AUTEL 7.4kW MaxiCharger",
+      "description": "AUTEL 7.4kW MaxiCharger, No Screen, 5-meter Cable (A07 Series) 106002078",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "7.4",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 10
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00024",
+      "kind": "charger",
+      "name": "AUTEL 7.4kW MaxiCharger",
+      "description": "AUTEL 7.4kW MaxiCharger, Digital Display, 5-meter Cable (A07 Series) 106002558",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "7.4",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 11
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00025",
+      "kind": "charger",
+      "name": "AUTEL 22kW MaxiCharger",
+      "description": "AUTEL 22kW MaxiCharger, No Screen, 5-meter Cable (A22 Series)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "22",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 12
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00026",
+      "kind": "charger",
+      "name": "AUTEL 22kW MaxiCharger",
+      "description": "AUTEL 22kW MaxiCharger, Digital Display, 5-meter Cable (A22 Series) 106002079",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "22",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 13
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00027",
+      "kind": "charger",
+      "name": "AUTEL 22kW MaxiCharger",
+      "description": "AUTEL 22kW MaxiCharger, LCD Display, 5-meter Cable(A22 Series) 106001729",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "22",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 14
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00028",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DH300",
+      "description": "Autel MaxiCharger DH300, Output power 240kW 2*CCS2 / Uncooled Cable: 300A (Max. 500A) 5 Meter, Peak Efficiency: 96.5%, Earhing System : 3Phase+PE, Power Factor >0.99, 15.6 inch LCD Touch Screen, Dimensions : 782mm x 478 mm x 2287mm THDi <3%(Full Load), IP54 & IK10, Double SIM 4G, Wi- Fi, Ethernet, AutoCharge, Plug & Charge, APP, RFID card, QR code, OTA updates via web portal OCPP 1.6 J (OCPP 2.0.1 Optional) with Cable Management Syetem (50kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "240",
+        "connector": "CCS2",
+        "phase": "3Phase+PE",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 15
+        }
+      ]
+    },
+    {
+      "sku": "EVAU-00035",
+      "kind": "charger",
+      "name": "Autel MaxiCharger DH120",
+      "description": "Autel MaxiCharger DH120 : Output Power120kW, 2*CCS2, Uncooled Cable: 200A (Max. 300A) 5 Meter, Peak Efficiency: 97%, Earhing System: 3Phases+PE, Power Factor >0.99, 15.6 inch LCD Touch Screen, Dimensions: 620 mm x 250 mm x 1950 mm THDi <3%, IP54 & IK10, Double SIM 4G/5G, Wi- Fi, Ethernet, AutoCharge, Plug & Charge, APP, RFID card, QR code, OTA updates via web portal, OCPP 1.6 J (OCPP 2.0.1 Optional) (60kW Granularity)",
+      "brand": "AUTEL",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "120",
+        "connector": "CCS2",
+        "phase": "3Phases+PE",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 16
+        }
+      ]
+    },
+    {
+      "sku": "EVKW-00001",
+      "kind": "charger",
+      "name": "KIWI DC 60kW EV Charger (WHITE VERSION)",
+      "description": "KIWI DC 60kW EV Charger (WHITE VERSION) Display: 7 Inch touch screen Input: 304V~485V Size: 1800*780*600mm Connector option: CCS2 Output voltage range:200VDC-1000VDC Output current: 200A Protection: IP55 Voltage frequency: 50Hz/60Hz Cable length: 5 Meters in default Communication method: Ethernet, 4G, OCPP1.6J temperature: -20℃-+55℃\"",
+      "brand": "KIWI",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "60",
+        "connector": "CCS2",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 17
+        }
+      ]
+    },
+    {
+      "sku": "EVKW-00002",
+      "kind": "charger",
+      "name": "KIWI DC 120kW EV Charger",
+      "description": "KIWI DC 120kW EV Charger Input: ≤250A 400V Size: 1675*705*545mm Connector option: CCS2*2 Output voltage range: 150VDC-1000VDC Output current: 200A Protection: IP55 Voltage frequency: 50Hz/60Hz Display: 7 Inch touch screen Cable length: 5 Meters Communication method: Ethernet, 4G, OCPP1.6J temperature: -20℃-+55℃",
+      "brand": "KIWI",
+      "tire_size": null,
+      "specifications": {
+        "power_kw": "120",
+        "connector": "CCS2",
+        "cable_length": "5 m",
+        "equipment_type": "เครื่องชาร์จ"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 18
+        }
+      ]
+    },
+    {
+      "sku": "EVSP-0003",
+      "kind": "charger",
+      "name": "Air-cooled Dispenser DT500",
+      "description": "Air-cooled Dispenser DT500, 2*CCS2 Guns, Uncooled Cable: 380A (Max. 500A); 200A (CHAdeMO), 5 Meter, Standby Power : <65W, Enclosure Rating : IP55&IK10, 8 inch LCD Touch Screen, AutoCharge, Plug & Charge, APP, RFID card, QR code, Credit Card (Optional), Dimensions : 322mm x 322mm x 1650mm, OTA updates via web portal, OCPP 1.6 J / OCPP 2.0.1 supported",
+      "brand": "",
+      "tire_size": null,
+      "specifications": {
+        "connector": "CCS2, CHAdeMO",
+        "equipment_type": "Dispenser / หัวจ่าย"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 19
+        }
+      ]
+    },
+    {
+      "sku": "EVSP-0004",
+      "kind": "charger",
+      "name": "Liquid-cooled Dispenser DT800",
+      "description": "Liquid-cooled Dispenser DT800, 2*CCS2 Guns, Liquid-cooled Cable: 500A (Max. 650A) 5 Meter, Standby Power : <65W, Enclosure Rating : IP55,IK10, 8 inch LCD Touch Screen, AutoCharge, Plug & Charge, APP, RFID card, QR code, Credit Card (Optional), Dimensions : 322mm x 322mm x 1950mm, OTA updates via web portal, OCPP 1.6 J / OCPP 2.0.1 supported",
+      "brand": "",
+      "tire_size": null,
+      "specifications": {
+        "connector": "CCS2",
+        "cable_length": "5 m",
+        "equipment_type": "Dispenser / หัวจ่าย"
+      },
+      "sources": [
+        {
+          "file": "รหัสสินค้า+รายละเอียด EV.xlsx",
+          "sheet": "รหัสสินค้า EV",
+          "row": 20
+        }
+      ]
+    }
+  ]
+}

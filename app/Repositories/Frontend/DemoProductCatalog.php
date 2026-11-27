@@ -15,10 +15,17 @@ class DemoProductCatalog implements ProductCatalog
         $this->products = require resource_path('data/frontend-products.php');
     }
 
+    private function displayProducts(): array
+    {
+        $products=$this->products;
+        if(auth('frontend')->user()?->isBusiness())foreach($products as &$product){$product['price_satang']=null;$product['compare_at_satang']=null;}
+        return $products;
+    }
     public function search(array $filters, int $page = 1): LengthAwarePaginator
     {
         $terms = preg_split('/\s+/u', Str::lower(trim($filters['q'] ?? '')), -1, PREG_SPLIT_NO_EMPTY);
-        $products = array_filter($this->products, function (array $product) use ($filters, $terms): bool {
+        $products = array_filter($this->displayProducts(), function (array $product) use ($filters, $terms): bool {
+            if (array_key_exists('_skus', $filters) && !in_array($product['sku'], $filters['_skus'], true)) return false;
             $haystack = Str::lower(implode(' ', [$product['sku'], $product['brand'], $product['name'], $product['size'], $product['description']]));
             foreach ($terms as $term) {
                 if (!str_contains($haystack, $term)) return false;
@@ -47,7 +54,7 @@ class DemoProductCatalog implements ProductCatalog
 
     public function find(string $sku): ?array
     {
-        foreach ($this->products as $product) {
+        foreach ($this->displayProducts() as $product) {
             if ($product['sku'] === $sku) return $product;
         }
         return null;
@@ -59,6 +66,6 @@ class DemoProductCatalog implements ProductCatalog
         foreach ($this->products as $product) $categories[$product['category']]['count']++;
         $brands = array_values(array_unique(array_column($this->products, 'brand')));
         sort($brands);
-        return ['categories' => $categories, 'brands' => $brands, 'total' => count($this->products), 'is_demo' => true];
+        return ['categories' => $categories, 'brands' => $brands, 'total' => count($this->products), 'is_demo' => true, 'supports_prices' => !(auth('frontend')->user()?->isBusiness() ?? false)];
     }
 }

@@ -32,26 +32,21 @@ class AuthController extends Controller
 
     public function login(Request $request)
     {
-        $this->normalizeEmail($request);
-        $data = $request->validate([
-            'email' => ['required', 'email', 'max:254'],
-            'password' => ['required', 'string', 'max:4096'],
-            'remember' => ['nullable', 'boolean'],
-        ]);
-
-        $limiter = $this->limiter();
-        $key = $this->limitKey('login', $request);
-        if ($limiter->tooManyAttempts($key, 5)) {
-            throw ValidationException::withMessages(['email' => 'ลองเข้าสู่ระบบหลายครั้งเกินไป กรุณารอ '.$limiter->availableIn($key).' วินาที']);
+        $login=$request->input('login',$request->input('email'));
+        if(is_string($login))$login=Str::lower(trim($login));
+        $request->merge(['login'=>$login]);
+        $data=$request->validate(['login'=>['required','string','max:254'],'password'=>['required','string','max:4096'],'remember'=>['nullable','boolean']]);
+        $limiter=$this->limiter();$key='frontend:login:'.hash('sha256',$data['login'].'|'.$request->ip());
+        if($limiter->tooManyAttempts($key,5))throw ValidationException::withMessages(['login'=>'ลองเข้าสู่ระบบหลายครั้งเกินไป กรุณารอสักครู่']);
+        $b2c=str_contains($data['login'],'@');
+        $credentials=[($b2c?'email':'username')=>$data['login'],'password'=>$data['password'],'account_type'=>$b2c?'b2c':'b2b','is_active'=>true];
+        if(!Auth::guard('frontend')->attempt($credentials,$request->boolean('remember'))){
+            $limiter->hit($key,60);throw ValidationException::withMessages(['login'=>'ข้อมูลเข้าสู่ระบบไม่ถูกต้อง หรือบัญชียังไม่พร้อมใช้งาน']);
         }
-
-        if (!Auth::guard('frontend')->attempt([
-            'email' => $data['email'], 'password' => $data['password'], 'is_active' => true,
-        ], $request->boolean('remember'))) {
-            $limiter->hit($key, 60);
-            throw ValidationException::withMessages(['email' => 'อีเมลหรือรหัสผ่านไม่ถูกต้อง หรือบัญชียังไม่พร้อมใช้งาน']);
+        $user=Auth::guard('frontend')->user();
+        if($user->isBusiness() && !\App\Models\Backend\CustomerModel::where('id',$user->customer_id)->where('isActive','Y')->exists()){
+            Auth::guard('frontend')->logout();$limiter->hit($key,60);throw ValidationException::withMessages(['login'=>'ข้อมูลเข้าสู่ระบบไม่ถูกต้อง หรือบัญชียังไม่พร้อมใช้งาน']);
         }
-
         $limiter->clear($key);
         $request->session()->regenerate();
         $request->session()->put('frontend.password_hash', Auth::guard('frontend')->user()->getAuthPassword());
@@ -87,7 +82,7 @@ class AuthController extends Controller
         $limiter->hit($ipKey, 60);
 
         try {
-            Password::broker('frontend')->sendResetLink(['email' => $data['email'], 'is_active' => true]);
+            Password::broker('frontend')->sendResetLink(['email' => $data['email'], 'is_active' => true, 'account_type' => 'b2c']);
         } catch (\Symfony\Component\Mailer\Exception\TransportExceptionInterface $exception) {
             Log::warning('Frontend password reset email delivery failed.', ['exception_type' => get_class($exception)]);
         }
@@ -120,7 +115,7 @@ class AuthController extends Controller
         $limiter->hit($key, 60);
 
         $status = Password::broker('frontend')->reset(
-            array_merge($data, ['is_active' => true]),
+            array_merge($data, ['is_active' => true, 'account_type' => 'b2c']),
             function (FrontendUser $user, string $password) {
                 $user->forceFill(['password' => Hash::make($password), 'remember_token' => Str::random(60)])->save();
                 event(new PasswordReset($user));
